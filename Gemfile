@@ -4,7 +4,7 @@ source "https://rubygems.org"
 gem "rails", "~> 8.1.0", ">= 8.1.4"
 
 # データベース
-gem "pg", "~> 1.1"
+gem "pg", "~> 1.7"
 
 # Webサーバー
 gem "puma", ">= 5.0"
@@ -40,7 +40,7 @@ gem "omniauth-rails_csrf_protection"
 gem "kaminari", "~> 1.3"
 
 # 検索機能
-gem "ransack", "~> 6.0"
+gem "ransack", "~> 6.1"
 
 # 管理画面
 gem "rails_admin", "~> 3.3"
@@ -55,18 +55,18 @@ gem "sassc-rails"
 gem "good_job"
 
 # 画像ストレージ（Cloudinary）
-gem "cloudinary", "~> 2.0"
+gem "cloudinary", "~> 2.4"
 gem "activestorage-cloudinary-service"
 
 # 画像処理（Active Storage バリアント）
-gem "image_processing", "~> 2.2"
+gem "image_processing", "~> 2.3"
 
 # Active Storage バリデーション
 gem "active_storage_validations", "~> 4.1"
 
 # HTTP クライアント（Gemini API 連携で使用）
 # cloudinary 経由の間接依存だったものを明示的な直接依存に切り出す
-gem "faraday", "~> 2.15"
+gem "faraday", "~> 2.16"
 
 # 起動時間の短縮キャッシュ
 gem "bootsnap", require: false
@@ -96,7 +96,7 @@ group :development, :test do
   gem "rubocop-minitest", require: false
 
   # テストフレームワーク(新規テストは spec/ に RSpec で書く)
-  gem "rspec-rails", "~> 8.0"
+  gem "rspec-rails", "~> 8.1"
   gem "factory_bot_rails"
   gem "faker"
 
